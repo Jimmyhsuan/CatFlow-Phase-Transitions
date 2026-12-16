@@ -1,0 +1,20 @@
+name: catflow
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - numpy==1.23.5
+      - scipy==1.11.1
+      - pandas==2.0.3
+      - matplotlib==3.7.2
+      - torch==2.6.0
+      - torchvision==0.21.0
+      - torchmetrics==1.4.2
+      - torchdiffeq==0.2.5
+      - pytorch-lightning==2.4.0
+      - tqdm==4.66.5
+      - jupyterlab==3.6.3
+      - ipykernel==6.25.0
+      - nbformat>=5.7,<6

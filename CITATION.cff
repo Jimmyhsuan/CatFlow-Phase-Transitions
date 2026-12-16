@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying CatFlow manuscript when using these research materials."
+title: "Probing Phase Transitions from Sparse Spin Configuration Data with Categorical Flow Matching"
+type: software
+authors:
+  - family-names: Wu
+    given-names: Hsuan-Yu
+  - family-names: Wang
+    given-names: Daw-Wei

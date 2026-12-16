@@ -1,0 +1,2 @@
+https://github.com/ToelUl/Lattice-Field-MCMC-GPU
+Local Python package compared byte-for-byte with Potts_model/lattice_field_mcmc before consolidation.
